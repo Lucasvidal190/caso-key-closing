@@ -1,10 +1,12 @@
+*Español · [English](README.en.md)*
+
 # Caso: Key Closing
 
-Un CRM con agentes de IA que atienden a los clientes de una empresa por WhatsApp, Instagram y la web. Lo creé, lo desarrollé y hoy lo usan clientes que pagan por él.
+**En siete días, el agente puso el precio en 116 de los 163 presupuestos de un comercio de materiales.** Los otros 47 quedaron para que los cotizara un vendedor.
 
-*Case study of a production AI agent platform I built. The code is private; this page explains the decisions.*
+Key Closing es un CRM con agentes de IA que atienden a los clientes de una empresa por WhatsApp, Instagram y la web. Lo creé, lo desarrollé y hoy lo usan empresas reales.
 
-**[key-closing.com](https://key-closing.com)** · El código es privado. Aquí cuento cómo está pensado, sin datos de clientes.
+**[key-closing.com](https://key-closing.com)** · El código es privado. Aquí cuento cómo funciona.
 
 ## El problema
 
@@ -43,8 +45,6 @@ FS Materiales vende materiales de construcción en La Plata, Argentina. Su agent
 **3. El equipo ve qué pasa con cada consulta.**
 
 ![Indicadores: 661 conversaciones, 163 presupuestos y 22 ventas](docs/indicadores.png)
-
-En esos siete días, **116 de los 163 presupuestos salieron con el precio puesto por el agente**. Los otros 47 quedaron para que los cotizara un vendedor.
 
 ![Evolución por día y embudo de conversión](docs/rendimiento.png)
 
