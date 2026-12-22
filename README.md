@@ -28,9 +28,44 @@ flowchart LR
 
 **Tecnologías:** TypeScript, React, Next.js, PostgreSQL, Supabase, Vercel y modelos de Anthropic, OpenAI y Google.
 
-## Un resultado
+## Así trabaja con un cliente real
 
-En los primeros ocho días con un comercio de materiales, el agente atendió el **81 % de las conversaciones**: 679 de 835. Es un solo cliente y un período corto, así que no lo presento como un promedio.
+FS Materiales vende materiales de construcción en La Plata, Argentina. Su agente se llama Ramiro. Estas capturas son de su cuenta y se publican con su autorización; los datos de las personas están ocultos.
+
+**1. El cliente manda una imagen con su lista y el agente la lee.**
+
+![Imagen con la lista de materiales y lo que leyó el agente](docs/lista-del-cliente.png)
+
+**2. El agente busca los precios y responde con el presupuesto.** El cuadro y los totales los arma el código, no el modelo.
+
+![Presupuesto de cinco productos enviado por WhatsApp](docs/presupuesto.png)
+
+**3. El equipo ve qué pasa con cada consulta.**
+
+![Indicadores: 661 conversaciones, 163 presupuestos y 22 ventas](docs/indicadores.png)
+
+En esos siete días, **116 de los 163 presupuestos salieron con el precio puesto por el agente**. Los otros 47 quedaron para que los cotizara un vendedor.
+
+![Evolución por día y embudo de conversión](docs/rendimiento.png)
+
+<details>
+<summary>Más métricas: anuncios, materiales y horarios</summary>
+
+**Qué anuncio trae presupuestos, no solo mensajes**
+
+![Conversaciones y presupuestos por anuncio](docs/anuncios.png)
+
+**Qué materiales se piden más**
+
+![Materiales más pedidos](docs/materiales.png)
+
+**Cuándo escriben los clientes**
+
+![Conversaciones por horario](docs/horarios.png)
+
+</details>
+
+*Datos del panel del 22 de diciembre de 2026, período «7 días». Es un solo cliente y una semana: muestran cómo se usa el producto, no un promedio. Las ventas las cierra el equipo de FS y no se le pueden atribuir solo al agente.*
 
 ## Decisiones que volvería a tomar
 
