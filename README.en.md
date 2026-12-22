@@ -8,6 +8,10 @@ Key Closing is a CRM with AI agents that answer a company's customers on WhatsAp
 
 **[key-closing.com](https://key-closing.com)** · The code is private. This page explains how it works. The screenshots are in Spanish.
 
+**[Open the platform](https://empresa.key-closing.com/login?modo=clave&usuario=agente)** · user **agente** · password **agente**
+
+This is Key Closing, the real product, with a made-up travel agency. You can look through the conversations, contacts and metrics. It is in Spanish.
+
 ## The problem
 
 In many small companies, customer messages arrive at night or all at once. By the time someone replies, the customer has bought somewhere else.

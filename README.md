@@ -8,6 +8,10 @@ Key Closing es un CRM con agentes de IA que atienden a los clientes de una empre
 
 **[key-closing.com](https://key-closing.com)** · El código es privado. Aquí cuento cómo funciona.
 
+**[Entrar a la plataforma](https://empresa.key-closing.com/login?modo=clave&usuario=agente)** · usuario **agente** · contraseña **agente**
+
+Es Key Closing, el producto real, con una agencia de viajes inventada. Puedes recorrer las conversaciones, los contactos y las métricas.
+
 ## El problema
 
 En muchas empresas chicas, las consultas llegan de noche o todas juntas. Cuando alguien contesta, el cliente ya compró en otro lado.
